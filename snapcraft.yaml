@@ -1,4 +1,4 @@
-name: cjwatson-null
+name: ines-almeida-null-snap
 version: "0.1"
 summary: Null snap for testing
 description:
@@ -7,5 +7,4 @@ base: core18
 parts:
   cjwatson-null:
     plugin: nil
-    override-build: git config --global http.proxy
-    source: https://commondatastorage.googleapis.com/chromium-browser-official/chromium-114.0.5735.90.tar.xz
+    override-build: snap install hello-world
