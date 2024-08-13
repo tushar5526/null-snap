@@ -4,7 +4,7 @@ summary: Null snap for testing
 description:
   This snap exists to help me test Launchpad's upload machinery.
 
-base: core24
+base: core22
 confinement: strict  # This is the required field
 
 parts:
