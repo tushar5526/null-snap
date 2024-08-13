@@ -3,7 +3,10 @@ version: "0.1"
 summary: Null snap for testing
 description:
   This snap exists to help me test Launchpad's upload machinery.
+
 base: core24
+confinement: strict  # This is the required field
+
 parts:
   cjwatson-null:
     plugin: nil
