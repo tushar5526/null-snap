@@ -5,4 +5,4 @@ jobs:
     test:
         series: jammy
         architectures: amd64
-        run: echo "hello world"
+        run: echo "s hello world"
