@@ -3,6 +3,6 @@ pipeline:
 
 jobs:
     test:
-        series: noble
+        series: jammy
         architectures: amd64
         run: echo "hello world"
