@@ -1,8 +1,0 @@
-pipeline:
-- test
-
-jobs:
-    test:
-        series: focal
-        architectures: amd64
-        run: echo "hello world"
