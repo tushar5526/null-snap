@@ -5,4 +5,4 @@ jobs:
     test:
         series: noble
         architectures: amd64
-        run: echo "s hello world"
+        run: echo "Tushar testing hello world"
