@@ -3,7 +3,7 @@ pipeline:
 
 jobs:
     test:
-        series: noble
+        series: focal
         architectures: armhf
         run: echo "QAStaging testing feb - Tushar testing hello world - test 3 - armhf"
 
