@@ -4,6 +4,6 @@ pipeline:
 jobs:
     test:
         series: noble
-        architectures: armhf
+        architectures: amd64
         run: echo "QAStaging testing feb - Tushar testing hello world - GPU builds - armhf"
 
