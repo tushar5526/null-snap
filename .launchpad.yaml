@@ -5,5 +5,5 @@ jobs:
     test:
         series: plucky
         architectures: amd64
-        run: echo "QAStaging testing feb - Tushar testing hello world - GPU builds - armhf"
+        run: echo "QAStaging testing feb - Tushar testing hello world - GPU builds - armhf - test 1"
 
