@@ -3,7 +3,7 @@ pipeline:
 
 jobs:
     test:
-        series: noble
+        series: jammy
         architectures: amd64
         run: echo "QAStaging testing feb - Tushar testing hello world - GPU builds - armhf - test 3"
 
