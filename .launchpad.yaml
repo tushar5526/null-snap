@@ -3,7 +3,7 @@ pipeline:
 
 jobs:
     test:
-        series: plucky
+        series: devel
         architectures: amd64
         run: echo "Testing LPCI 1"
 
