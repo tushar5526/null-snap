@@ -3,7 +3,7 @@ pipeline:
 
 jobs:
     test:
-        series: devel
+        series: noble
         architectures: amd64
         run: echo "Testing LPCI 1"
 
