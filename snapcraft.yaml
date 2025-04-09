@@ -4,8 +4,14 @@ summary: A simple Hello World snap  # A short summary of your snap
 description: |
   This is a basic snap example that prints "Hello, World!" when run.
 
-base: core24  # The base snap to use
+base: core24 # The base snap to use
 confinement: strict  # Type of confinement
+
+platforms:
+  focal:
+    build-on: [amd64, arm64]     # this means ubuntu@20.04:amd64
+    build-for: [amd64, arm64]
+
 
 apps:
   hello:
