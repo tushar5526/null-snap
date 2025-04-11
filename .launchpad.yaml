@@ -5,5 +5,5 @@ jobs:
     test:
         series: noble
         architectures: s390x
-        run: echo "Testing LPCI 2"
+        run: echo "Testing LPCI 3"
 
