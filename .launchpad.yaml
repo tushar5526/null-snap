@@ -4,6 +4,6 @@ pipeline:
 jobs:
     test:
         series: noble
-        architectures: s390x
-        run: echo "Testing LPCI 7"
+        architectures: amd64
+        run: echo "Testing LPCI 7 GPU builds on amd64"
 
