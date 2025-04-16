@@ -5,5 +5,5 @@ jobs:
     test:
         series: noble
         architectures: amd64
-        run: echo "Testing LPCI 7 GPU builds on amd64"
+        run: echo "Testing LPCI 8 GPU builds on amd64"
 
